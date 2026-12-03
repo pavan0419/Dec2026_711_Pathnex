@@ -1,0 +1,20 @@
+What I have learnt in today's class ?
+
+# 2 hours watched Class 2 live session on Youtube
+# 2 hours practiced CLI commands such as touch, cat, head, tail, grep, find, mv(renaming), umask 022, @ / xattr (extranal attribute/metadate), echo command to print output.
+
+
+Notes :
+
+- Types of Links : Soft and Hard links and Difference between them. 
+-  What is Inode and usage
+-  How to read file permissions, and how to differenciate between file and folder permission using chmod.
+-R  Read =4
+ W Write =2
+ X Execute =1
+ 
+- What is Umask and how is it used.
+
+- We can execute file using .filename and how to run a command.
+
+Homework - Practice file compression and archving commands.
