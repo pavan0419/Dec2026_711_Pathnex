@@ -1,0 +1,5 @@
+What I did today:
+
+# 2hours  Practiced how to launch, set inbound rules for instances.
+# 2 hours STudied and Practiced Linux CLI commands and understood how to nativigate between files and folders.
+# 1 Hour Created Git Repo and followed the instructions on setup.
